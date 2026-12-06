@@ -4,6 +4,10 @@ This document records agreed design constraints, not an implemented architecture
 The product model, language, framework, persistence technology, and deployment
 topology remain open.
 
+See [Product Vision and Domain Discovery](domain.md) for established requirements,
+working vocabulary, and candidate responsibility boundaries. Those candidates are
+not yet accepted bounded contexts or deployment decisions.
+
 ## Data and operations
 
 Model state as immutable, validated data structures without mutable aliases.
@@ -53,6 +57,8 @@ at the composition boundary.
 - Meaning and number of application instances and their backend responsibilities.
 - Implementation stack, module layout, and automated dependency-boundary checks.
 - Public contracts, persistence and migration strategy, and release/version scope.
+- Definition revision storage and lookup, and player backup and restore across
+  frontend choices. Google Drive is a candidate backup destination.
 - Deployment targets and the point at which the product becomes shippable.
 
 Record significant decisions under `docs/decisions/` with a numbered filename,

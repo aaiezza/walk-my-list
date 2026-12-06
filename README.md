@@ -1,8 +1,18 @@
 # Walk My List
 
-Walk My List is starting fresh. The product vision and technology choices will be
-developed here as the project takes shape. No application is implemented on this
-branch yet.
+Walk My List is a planned gameplay companion for tracking tasks, collections, and
+narrative milestones within a particular save. It aims to help players update
+their progress during play and understand which tasks are possible next, across
+collectathons, linear games, and games with finite and repeatable content.
+
+The project separates a full game definition from the progress a player manually
+records for a save. The project plans to archive definition revisions, support
+progress migrations, and give players a way to back up and restore their saves.
+Players can override default completion targets. Future guidance may recommend
+tasks or optimized paths. The project is in domain discovery.
+
+Read [Product Vision and Domain Discovery](docs/domain.md) for the problem
+statement, working vocabulary, confirmed requirements, proposals, and questions.
 
 ## Project foundations
 
@@ -38,7 +48,8 @@ branch yet.
 Read [CONTRIBUTING.md](CONTRIBUTING.md) for development, testing, commit, and release
 policies; [AGENTS.md](AGENTS.md) applies those policies to coding agents.
 [Architecture guidance](docs/architecture.md) describes dependency boundaries and
-open decisions. [CHANGELOG.md](CHANGELOG.md) records meaningful changes.
+open decisions. [Domain discovery](docs/domain.md) records the emerging product
+model. [CHANGELOG.md](CHANGELOG.md) records meaningful changes.
 
 Build, test, and run instructions will be added with the first implementation.
 There is no selected toolchain or CI/CD pipeline yet.
